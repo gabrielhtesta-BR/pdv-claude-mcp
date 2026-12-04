@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "pdv": {
+      "command": "node",
+      "args": ["C:/caminho/para/pdv-mcp-demo/mcp-server/index.js"],
+      "env": {
+        "SUPABASE_URL": "https://SEU-PROJETO.supabase.co",
+        "SUPABASE_SERVICE_ROLE_KEY": "COLE-AQUI-A-CHAVE-SOMENTE-NA-SUA-MAQUINA",
+        "ESTABLISHMENT_ID": "a0000000-0000-0000-0000-000000000001"
+      }
+    }
+  }
+}
